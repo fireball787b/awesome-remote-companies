@@ -120,6 +120,7 @@ A curated list of awesome [100% remote working companies](https://en.wikipedia.o
 ## Compare Employee Reviews, Consumer Ratings & Salary Data
 1. [Glassdoor](https://www.glassdoor.com/member/home/index.htm)
 2. [Comparably](https://www.comparably.com/)
+3. [Opus LatAm Software & AI Engineer Salary Dataset](https://github.com/ParseForge/latam-software-engineer-salary-dataset-2026) - Open CC-BY-4.0 2026 compensation dataset for Latin American software and AI engineers.
 
 ## Remote job boards
 1. [Remote Jobs With Salary](https://remotejobswithsalary.com) - Only remote jobs that include salary.

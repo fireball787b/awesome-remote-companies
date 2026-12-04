@@ -140,6 +140,7 @@ A curated list of awesome [100% remote working companies](https://en.wikipedia.o
 1. [RemoteBase](https://remotebase.com/jobsAlt)
 1. [Remotefront.io](https://www.remotefront.io/)
 1. [AI Dev Jobs](https://aidevboard.com) - AI/ML-focused job board with 7,700+ positions from 440+ AI companies. Free API and MCP server.
+1. [Tivrin](https://tivrin.com/remote) - Verified remote worldwide and global direct career-site openings across 33,000+ employers, with 1-click autofill, stated-pay benchmarks, and open-source [Direct Career Portals](https://github.com/Tivrin/awesome-direct-career-portals).
 1. [Remote.co](https://remote.co/remote-jobs/)
 1. [RemoteOK](https://remoteok.com/) - Scrapes many job board feeds for remote positions.
 2. [RemoteYeah](https://remoteyeah.com/) - software developer jobs only (fe, be, fs, devops, devops, ml/ai, web3, ...)

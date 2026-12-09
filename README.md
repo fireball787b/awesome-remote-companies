@@ -148,6 +148,7 @@ A curated list of awesome [100% remote working companies](https://en.wikipedia.o
 3. [Remotive](https://remotive.com/)
 4. [Rviewer](https://rviewer.io/jobs) - Certify your skills with a single challenge and apply for many tech job offer. Only for Spain.
 5. [Talent.io](https://www.talent.io/) - For France and Germany only
+1. [VisaPath](https://visaspaths.com/visa-jobs/) - Search 8.77M+ direct-ATS remote & visa-sponsored jobs.
 6. [Wellfound (formerly angel.co)](https://wellfound.com/jobs) - Startup Jobs. Search by going to Job Type, and selecting "Remote OK".
 7. [Working nomads](https://www.workingnomads.com/jobs)
 

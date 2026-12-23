@@ -165,6 +165,7 @@ A curated list of awesome [100% remote working companies](https://en.wikipedia.o
 Subscribe to jobs alerts by companies [Job dispatch companies](https://www.jobdispatch.co/careers) or from collections [Job dispatch collections](https://www.jobdispatch.co/job-collections)
 
 ## Lists and articles
+1. [Remote companies hiring now](https://anywhereroles.com/remote-companies-hiring) - Companies with open remote jobs on their own careers pages.
 1. [Remote only](https://about.gitlab.com/company/culture/all-remote/) - Manifesto, tips, company list, and more
 
 ## Other resources

@@ -130,6 +130,7 @@ A curated list of awesome [100% remote working companies](https://en.wikipedia.o
 1. [DailyRemote](https://dailyremote.com/)
 1. [Findjobit](https://www.findjobit.com/jobs) - Remote jobs for IT professionals in Latin America.
 1. [Flex jobs](https://www.flexjobs.com/remote-jobs/world/Anywhere)
+1. [Health Vietnam Jobs](https://healthvietnam.com/jobs/location/hybrid) - Free Vietnam & hybrid healthcare/HealthTech job board.
 2. [Hiring cafe](https://hiring.cafe/) - Scrapping jobs from the company's official website
 1. [hiring.lat](https://hiring.lat/) - Remote and relocation job listing platform for LATAM talent. 
 1. [Jaabz](https://jaabz.com/) - Tech jobs with visa sponsorship, relocation, and remote filters.

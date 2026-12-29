@@ -159,6 +159,7 @@ A curated list of awesome [100% remote working companies](https://en.wikipedia.o
 1. [FreshRemoteRoles](https://freshremoteroles.com/) - Fully remote jobs from company career pages. No hybrid or onsite. Free, no account.
 1. [Jobs Every Hour](https://jobseveryhour.com/remote/) - Remote jobs from employers' career pages. Free, no sign-up.
 1. [OpenRadar](https://openradar.fun/) - Open-source job and project aggregator with salary analytics.
+1. [Otto Sensei](https://www.ottosensei.com/jobs/remote) - Remote jobs from company career sites, checked daily. Free search.
 1. [Remote4Me](https://remote4me.com/#jobs)
 1. [We work remotely](https://weworkremotely.com/100-percent-remote-jobs)
 
